@@ -5,21 +5,21 @@
 class Md365 < Formula
   desc "AI- and human-friendly CLI for Microsoft 365 - calendars, contacts, and mail as Markdown"
   homepage "https://github.com/lcorneliussen/md365"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/lcorneliussen/md365/releases/download/v0.5.0/md365_0.5.0_darwin_amd64.tar.gz"
-      sha256 "9a345e9d19933c5f054c571de9f4283e5a831bfe7d3eeb437cd441004628564c"
+      url "https://github.com/lcorneliussen/md365/releases/download/v0.6.0/md365_0.6.0_darwin_amd64.tar.gz"
+      sha256 "354ddabcbf321a00cc7d07f99b373235d70d35f117ed19292875e2b6ce2e4550"
 
       define_method(:install) do
         bin.install "md365"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/lcorneliussen/md365/releases/download/v0.5.0/md365_0.5.0_darwin_arm64.tar.gz"
-      sha256 "57e10b1bef4d5e4e090330181197ecadabc646ab908a71ef84607bbe7cc26cdc"
+      url "https://github.com/lcorneliussen/md365/releases/download/v0.6.0/md365_0.6.0_darwin_arm64.tar.gz"
+      sha256 "3bf47335138cf4b2cb7b7696507a1ef1f5077a88e068c17ad7de766a871625ff"
 
       define_method(:install) do
         bin.install "md365"
@@ -29,15 +29,15 @@ class Md365 < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lcorneliussen/md365/releases/download/v0.5.0/md365_0.5.0_linux_amd64.tar.gz"
-      sha256 "511447fc54d21480201f546f7aa6b041a6902866bf1f42f85fba148af649d18b"
+      url "https://github.com/lcorneliussen/md365/releases/download/v0.6.0/md365_0.6.0_linux_amd64.tar.gz"
+      sha256 "cf38249fab9829c3088ab5cc5cf4084a2edd6008462562d3dc95aa34d71d9beb"
       define_method(:install) do
         bin.install "md365"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lcorneliussen/md365/releases/download/v0.5.0/md365_0.5.0_linux_arm64.tar.gz"
-      sha256 "beca85431bc1cc9bd525011056e0bf6fdbb5c13f2b7768fced0a7e494f59b0f7"
+      url "https://github.com/lcorneliussen/md365/releases/download/v0.6.0/md365_0.6.0_linux_arm64.tar.gz"
+      sha256 "1560efe33e923943761d7cb36093a8259e11d9b888cf1d84d94fef2a9e660b5a"
       define_method(:install) do
         bin.install "md365"
       end
